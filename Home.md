@@ -5,5 +5,7 @@
 
 Frappe app that allows controlling comment visibility for tagged user and support multiple level replies. Helpful to add private comments in a discussion on any doc’s single view.
 
-
-![Frappe-Comment-xt](https://github.com/rtCamp/comment-enhancer/assets/26240780/0de97ea3-3e96-4ea9-8184-19b92aae47a5)
+<div align="center">
+<img src="https://github.com/rtCamp/comment-enhancer/assets/26240780/0de97ea3-3e96-4ea9-8184-19b92aae47a5" />
+<img src="https://github.com/user-attachments/assets/78e61327-5576-4235-98de-973fa48b038e" />
+</div>
